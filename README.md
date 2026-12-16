@@ -58,15 +58,13 @@ Proyek CNN kucing ini menjadi fondasi riset dan arsitektur dasar untuk submissio
 ## 🎥 5. Tugas & Demonstrasi Lainnya: Implementasi SoC Nios V/c
 Selain akselerator CNN, kami juga menyelesaikan tugas perancangan System-on-Chip (SoC) menggunakan soft-processor RISC-V.
 
+*   **Rainer Zaviere Raffi** (101022300061)
+*   **Annisa Ririen Nasyifa Lennggogeny** (101022330123)
+
 **Deskripsi Tugas:**
 Implementasi sistem System-on-Chip (SoC) berbasis soft-processor RISC-V (Intel Nios V/c Compact Microcontroller) yang terhubung dengan Custom IP pengendali LED melalui antarmuka Avalon Memory-Mapped (Avalon-MM) pada board FPGA Terasic DE10-Nano (5CSEBA6U23I7).
 
 👉 **Tonton Video Tutorial & Demonstrasi Implementasi di YouTube:** 
 ### [Link Video Demonstrasi Nios V/c](https://youtu.be/uAUgWcvEiss)
 
----
 
-## 👥 6. Penyusun
-
-*   **Rainer Zaviere Raffi** (101022300061)
-*   **Annisa Ririen Nasyifa Lennggogeny** (101022330123)
